@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+    <meta name="viewport" content ="width=device-width, initial-scale=1.0">
+    <meta http-equiv="CONTENT-TYPE" content="text/html; charset=UTF-8">
+  <title>Project</title>
+  <style type="text/css">
+ 
+   .background {
+       background: rgba(110,110,110,0.6);
+       border: rgba(110,110,110,0) solid 3px;
+       border-radius: 7px;       
+   }
+    body {
+    margin: 0;
+    
+    font-family: 'Poppins', sans-serif;
+    line-height: 1.2;   /* Poppins is tall, this keeps text from spilling */
+}
+
+
+.navbar, .fancy-line {
+    margin-left: 1px;
+    margin-right: 1px;
+}
+ 
+   * {
+    text-decoration: none;
+   }
+    @font-face {
+        src: url('Poppins-Regular.ttf');
+        font-family: 'Poppins';
+    }  
+    @keyframes fadeUp {
+      from {
+          opacity: 0;
+          transform: translateY(15px);
+               }
+        to {
+           opacity: 1;
+transform: translateY(0px);
+        }            
+    }
+    @keyframes fadeDown {
+    from {
+        opacity: 1;
+        transform: translateY(0);
+    }
+    to {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+}
+    .fancy-line {
+        height: 1px;
+        
+        border: none;
+         background: linear-gradient(to bottom, rgba(0, 0, 0,0.3) 75%, gray 250%);      
+        margin: 10px 0;
+        border-radius: 0px;
+       
+    }
+    section {
+    padding: 40px 40px;
+    min-height: 10px;
+    text-align: center;
+}
+.container {
+    width: 80%;
+    max-width: 600px;
+    margin: 20px auto;
+    padding: 20px;    
+    border-radius: 0px;
+    text-align: center;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.6);
+    animation: fadeUp 2.5s ease-in-out both;
+    background: linear-gradient(to bottom, rgba(0,0,0,0)75%, black 250%);        
+}
+    .container_2 {
+    position: relative;
+        left: -31px;
+        top: -35px; 
+        right: -51px;
+        
+    width: 100%;
+    max-width: 219px;
+    margin: 0px auto;
+    padding: 60px;
+    padding-bottom: 405px;
+    border-color: rgba(0,0,0,0.1);
+    border: 2px solid rgba(255,255,255, 0.1);         
+    border-radius: 3px;
+    text-align: center;
+    animation: fadeUp 3.5s ease-in-out both;        
+}
+    .container_3 {
+        position: relative;
+        left: -56px;
+        top: -57px; 
+        right: -62px;
+        
+    width: 100%;
+    max-width: 207px;
+    margin: 0px auto;
+    padding: 60px;
+    padding-bottom: 100px;
+    border-color: rgba(0,0,0,0.4);
+border: 2px solid rgba(255,255,255, 0.4);         
+    border-radius: 3px;
+    text-align: center;
+    animation: fadeUp 3.5s ease-in-out both;
+        
+}
+.firstSection { background-color: #dbdbdb; height: 10px;}
+.secondSection { background-color: #f2f2f2; height: 760px;}
+.thirdSection { background-color: #232323; height: 400px;}
+.fourthSection { background-color: white; height: 10px;}
+ 
+    /* #### FOR NAVIGATION #### */
+  .navbar {
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.4);
+       
+      font-family: calibri;
+      padding-right: 13px;
+      padding-left: 13px;  
+      }
+    
+  .navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+    /*  #### FOR LOGO #### */
+  .logo {
+      animation: fadeUp 2s ease-in-out both;      
+
+      margin-left: 21px;
+      margin-top: 10px;
+    }
+  .logo a{
+    padding-right: 12px;
+    padding-left: 20px;
+    font-family: helvetica, sans-serif;
+    text-shadow: 0 0 5px #000000;
+    font-size: 18px;
+    font-weight: 350;
+    color: white;
+    text-align: center; 
+      position: relative; top: -35px; left: -20px;
+}
+    /* #### FOR LIST #### */
+li {
+      position: relative;
+      top: -130px;
+    left: 40px;
+      list-style: none;
+      display: inline-block;
+}
+li a {
+      color: #fdf9a9;
+      font-size: 13px;
+      font-weight: 400;
+      margin-left: 40px;
+      margin-right: -20px;
+      text-shadow:
+      0 0 1px #ffcd22,
+      0 0 10px #ffcd22,
+      0 0 1px #ffcd22,
+      0 0 1px #ffcd22;
+}       
+    .fancy-line {
+    margin: 0;
+    width: 100%;
+    border-radius: 0;
+}
+    #navLine {
+    position: absolute;
+    height: 1px;
+    background: #ff7e00;
+    z-index: 5;
+    transition: left 0.4s ease, top 0.4s ease, width 0.4s ease;
+}
+    /* #### FOR SCREENFRAME #### */
+    .screen-edge-frame {
+      position: fixed;
+      top: 0;
+      left: 0;
+      bottom: 0;  
+      right:0; 
+      pointer-events: none;
+      box-sizing: border-box;    
+      border: 4px solid #1b1b1b;
+      z-index: 100;  
+    } 
+    
+html, body { overflow-x: hidden; }
+button {
+    transition: scale 0.35s ease-in-out;
+    background: #7b2cbf !important;   /* purple */
+
+    user-select: none;
+    -webkit-user-select: none;
+    -webkit-touch-callout: none;
+    -webkit-tap-highlight-color: transparent;
+}
+
+button:active {
+    scale: 1.1;
+}
+    .qm {
+    transition: scale 0.25s ease;
+    user-select: none;
+    -webkit-tap-highlight-color: transparent;
+}
+
+    .qm:active {
+    scale: 1.1;
+}
+    .p {
+       text-align: left;
+       font-family: verdana, sans-serif;
+       font-size: 15px;
+       text-shadow: 2px 2px 4px solid rgba(0,0,0,0.5);        
+       margin: 0;
+       font-weight: 340;
+       position: relative;
+       top: -45px;
+       right: -20px;
+       animation: fadeUp 3s ease-in-out both;
+    }
+    .explore {
+    display: inline-block;
+    margin: 0;
+    font-size: 34px;
+    letter-spacing: 4px;
+    font-family: sans-serif;
+    background: linear-gradient(90deg, #00c853, #b9ffca, #00ff6a, #00c853);
+    background-size: 300% 100%;
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    filter: drop-shadow(0 2px 3px black);
+    animation: shine 3s linear infinite;
+}
+
+@keyframes shine {
+    from { background-position: 0% 50%; }
+    to { background-position: 150% 50%; }
+}
+    #blurLayer {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 9;
+    background: rgba(0,0,0,0.15);
+    -webkit-backdrop-filter: blur(5px);
+    backdrop-filter: blur(5px);
+    visibility: hidden;
+    opacity: 0;
+    transition: opacity 0.8s ease, visibility 0.8s;
+}
+
+#blurLayer.show {
+    visibility: visible;
+    opacity: 0.8;
+}
+    .blur-me {
+    transition: filter 0.8s ease;
+}
+
+#blurLayer.show ~ .blur-me,
+#blurLayer.show ~ * .blur-me {
+    filter: blur(5px);
+}
+    </style>
+  
+</head>
+<body>
+    <div class="screen-edge-frame"></div>
+<div id="blurLayer"></div>
+    
+    <section style="background-image: url('/storage/emulated/0/Download/Amazing_paradise.jpg'); background-size: cover; background-position: center; min-height: 100px; height: 100px; padding-bottom: 100px;" class="firstSection">
+        <hr class="fancy-line" style="border: 0px solid black; box-shadow: 0px 1px 8px rgba(0,0,0,0.3); border-radius: 4px; width: 360px; height: 55px; position: relative; top: -40px; left: -39px;">
+        
+<div>
+  <nav class="navbar" style="position: relative;">
+
+    <div style="position: absolute; top: 0; left: 0; right: 0; bottom: 0; display: flex; flex-direction: column; justify-content: center; align-items: center; pointer-events: none; animation: fadeUp 2.5s ease-in-out both;">
+        <h2 class="explore">EXPLORE</h2>
+        <p style="margin: 6px 10px 0; font-size: 12px; color: white; text-shadow: 0 0 5px black;">"A sightseeing website."</p>
+    </div>
+      
+    <div class="navdiv">
+      <div class="logo"><a href="#">Project</a></div>              
+             <ul>
+                 <!-- PHOTOS BUTTON-->   
+        <li><a href="Photos.html" style="position: relative; bottom: -3px; right: -1.2px;">Photos</a></li>
+             </ul>
+      <p class="logo" style="text-shadow: 0 0 5px #000000; font-family: monospace, sans-serif; font-size: 18px; font-weight: 420; color: #b357ff; position: relative; top: -100px; left: 125px; ">ITCOM-1</p>
+    
+             
+    </div>
+  </nav>
+    <ul>
+        <!-- ## MAIN PAGE BUTTON -->
+    <li><a href="#" class="active" style="font-family: calibri; animation: none;position: relative; top: -81.5px; left: -47.5px; text-decoration: none; margin-right: -30px; margin-left: -192px; font-size: 13px; padding: 4px;">Main Page</a></li>
+    </ul>
+    <ul>
+        <!-- ## CULTURE BUTTON -->
+        <li><a href="Cultures.html" style="font-family: calibri; animation: none; position: relative; top: -119.5px; left: -49.5px; text-decoration: none; margin-left: 150px; font-size: 13px; padding: 4px; white-space: nowrap; line-height: 1.2; display: inline-block; text-align: center;">Cultures and<br>Traditions</a></li>
+        </ul>
+        </section>    
+      
+ 
+        <img src="logo_TL.svg" height="28" width="50" style="box-shadow: 0 0px 8px rgba(0, 0, 0, 0.6); position: relative; top: -225px; left: 20px">
+  
+            <hr class="fancy-line blur-me" style="border-left: 7px solid #4e4e4e; position: relative; left: 4px; top: -15px; height: 40px; animation: fadeUp 2.5s ease-in-out both;">
+        <p class="p blur-me" style="font-size: 20px;">✓ Something to Know About!</p> 
+        <section style="background: white;" class="secondSection" >
+            
+            <!--QUESTION MARK CONTAINER.-->
+            <div class="container" style="text-shadow:
+      0 0 5px #ffcd22,
+      0 0 15px #ffcd22,
+      0 0 30px #ffcd22,
+      0 0 40px #ffcd22;
+            position: relative; z-index: 10;
+            top: -82px;
+            left: 100px;
+            width: 85px;
+            height: 173px;
+            
+               
+                background: rgba(255,255,255,1);">
+                
+                <img src="/storage/emulated/0/Download/qm.jpeg" height="30" width="30" onclick="toggleAbout()" class="qm" style="top: -10px; animation: fadeUp 2.6s ease-in-out both; position: relative;">
+
+<div id="aboutFrame" style="display: none; text-align: left; position: absolute; top: -4px; left: -205px; right: 140px; bottom: -10px; z-index: 30; box-sizing: border-box; padding: 7px; overflow: auto; background: white; border: 1px solid black; border-radius: 10px; box-shadow: 0 4px 10px rgba(0,0,0,0.5); height: 185px;">
+    <p style="margin: 0; color: black; font-size: 10px; text-shadow: none;">This project shows our teamwork and what we learned in ITCOM-1 with John Lloyd, Tyron was the lead programmer in setting the whole website to a great visual designs, i had fun in programming that's what made me strive for this. On the other hand, J. Lloyd as a photographer who sent me photos to display it on a photo page, he must've had great efforts in capturing photos. </p>
+</div>
+                
+                <h1 style="font-size: 15px; color: #b357ff; font-family: monospace, sans-serif; animation: fadeUp 3s ease-in-out both; text-shadow: 0 0 4px rgba(0,0,0,0.4) ; position: relative; top: -20px; left: 0; ">ABOUT PROJECT</h1>              
+                 <p style="text-align: justify; text-shadow: none; font-size: 13px; font-family: Poppins, serif; font-weight: 290; position: relative; top: -25px; animation: fadeUp 3.5s ease-in-out both;">We will entertain you about our efforts in the making of a project.</p>
+
+            </div>
+           
+            <!--WITH PAPER ICON CONTAINER. -->
+            <div class="container" style="text-shadow:
+      0 0 5px #ffcd22,
+      0 0 15px #ffcd22,
+      0 0 30px #ffcd22,
+      0 0 40px #ffcd22;
+            position: relative;
+            top: -315px;
+            left: -77px;
+            width: 125px;
+            height: 65px;
+             
+            border-left: 4px solid #d6006f;                
+            background: rgba(255,255,255,1);">
+                
+                <p style="padding-right: 25px;text-shadow: none; position: absolute; left: 5px; right: 0px; top: 3px; margin: 0; font-weight: 350; animation: fadeUp 3s ease-in-out both; color: #000000; font-size: 11px; line-height: 1.35; text-align: left;">Tyron and Lloyd worked together for a project to accomplish, as a first project to be completed, we are honored to do this activity.</p>  
+                <img src="paper~2.jpg" style="animation: fadeUp 2.5s ease-in-out both; border: 1px solid rgba(0,0,0,0.6); border-radius: 2px; position: absolute; top: 10px; left: 143px; height: 15px; width: 13px;">   
+            </div>
+            <!--OUR ROLES.--> 
+<div style="position: absolute; height: 0;">
+    <div style="position: absolute; top: -320px; left: -22px; width: 170px; box-sizing: border-box; padding: 12px; text-align: left; background: white; border-left: 4px solid #d6006f; box-shadow: 0 3px 8px rgba(0,0,0,0.4); animation: fadeUp 2.5s ease-in-out both;">
+        <h3 style="margin: 0 0 6px; font-size: 14px; font-family: monospace, sans-serif; color: #b357ff; text-shadow: 0 0 8px rgba(0,0,0,0.5);">👥 OUR ROLES</h3>
+        <p style="margin: 0 0 4px; font-size: 11px;"><b>Tyron:</b> Lead programmer and web designer.</p>
+        <p style="margin: 0; font-size: 11px;"><b>John Lloyd:</b> Photographer for our photo page.</p>
+    </div>
+</div>
+            
+            <!-- PRIVACY POLICY -->
+            
+            <div style="position: relative; top:-115px; animation: fadeUp 2s ease-in-out both; text-align: justify; padding-left: 30px; padding-right: 0px; margin: 0;">
+                <p style="font-size: 10px; animation: fadeUp 3s ease-in-out both; position: relative; left:-45px; top: -80px; ">By tyron Dave Baladjay | John Lloyd Estoya</p>
+                <hr style="animation: fadeUp 2.5s ease-in-out both;position: relative; top: -35px; left: -71px; width: 140px;">
+                <p style="font-family: arial; font-size: 22px; animation: fadeUp 2.5s ease-in-out both; position: relative; left: -15px; top: -80px;">PRIVACY POLICY</p>                                                          
+                <p style="color: rgba(0,0,0,0.75); font-size: 15px; animation: fadeUp 2.5s ease-in-out both; position: relative; top: -85px; left: -20px; ">This website is for sightseeing and fun purposes only, apparently the web developer (tyron) applied dynamics, note that this is a student's project, hacking into someone's work is prohibited, hence any act of plagiarism is also prohibited. Either way, the website does update monthly, more pictures to be added and let you see the wonders of municipality of Tibiao.</p>
+                
+               
+            </div> 
+            <!-- TOOLS -->            
+            <div style="height: 180px;background: rgba(0,0,0,0.1); border-radius: 7px; padding: 10px; position: relative; top: -210px; animation: fadeUp 3s ease-in-out both;">
+                <p style="color: purple; font-family: Calibri, sans-serif; font-size: 18px; position: relative; top: -15px; left: -95px;">TOOLS</p>  
+                <hr style="position: relative; left: -95px; top: -33px; width: 60px;">
+                <p style="position: relative; top: -30px; text-align: justify; font-weight: 250; font-size: 13px; font-family: Poppins, sans-serif;">Tools we used were HTML, CSS, and a little bit of JavaScript.</p>
+                <p style="position: relative; top: -30px; text-align: justify; font-weight: 250; font-size: 13px; font-family: Poppins, sans-serif;">An application used: </p>
+                <img src="Code Studio.jpg" height="50" width="100" style="border-radius: 8px; position: relative; top: -60px; right: -60px;">
+            <p style="position: relative; top: -55px; text-align: justify; font-weight: 250; font-size: 13px; font-family: Poppins, sans-serif;">Device used: Mobile / Cellphone</p>
+                            </div>
+            <!-- PRIVACY POLICY END --> 
+            
+            
+            <!-- E, D, K -->
+      <div id="moreCard" class="container" style="background-image: url('/storage/emulated/0/Download/mountain.jpg'); z-index: 2; background-repeat: no-repeat; background-size: cover; height: 105px; width: 300px; position: absolute; top:1000px; left: 10px; ">
+          <img src="handshake.webp" style="animation: fadeUp 2.5s ease-in-out both; position: relative; top: -10px; left: -85px; height: 130px; width: 130px;">            
+          <h1 style="position: relative; top: -130px; font-size: 19px; font-weight: 350; color: #fb0192; text-align: right;   filter: drop-shadow(1px 0 0 white) drop-shadow(-1px 0 0 white) drop-shadow(0 1px 0 white) drop-shadow(0 -1px 0 white);">
+               <span style="display: inline-block; background-image: linear-gradient(45deg, lime, magenta); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent;">Encouragement<br>Dedication<br>Knowledge</span>
+          </h1>
+                  <div id="moreFrame" style="display: none; position: absolute; top: 10px; left: 10px; right: 10px; bottom: 48px; z-index: 3; box-sizing: border-box; padding: 10px; overflow: auto; background: rgba(255,255,255, 0.95); border: 1px solid black; border-radius: 10px; box-shadow: 0 4px 10px rgba(0,0,0,0.5); animation: fadeUp 0.8s ease both;">
+    <p style="margin: 0; font-size: 12px; color: black; text-align: center;">-We encourage each other, stay dedicated, and keep learning to finish our project.</p>
+      
+                      <p style="margin: 0; font-size: 12px; color: black; text-align: center;">-Hard work finally pays off.</p>
+                
+                  </div>
+
+<button id="moreButton" onclick="toggleFrame()" style="position: absolute; right: 20px; bottom: 10px; z-index: 4; padding: 1px 5px; color: white; background: #d6006f; border: 1px solid black; box-shadow: 0 3px 6px rgba(0,0,0,0.5);border-radius: 10px;">View more ➤</button>  
+      </div>
+            
+            
+            <hr class="fancy-line" style="background: linear-gradient(to top, rgba(0,0,0,0.3) 50%, white 100%); z-index: 1; width: 360px; height: 115px; position: absolute; top: 1057px; left: 0;">
+            
+            
+        </section>
+        <hr class="fancy-line"> 
+        
+        <section class="thirdSection">
+            <div class="container_2">
+                
+                <h2 style="font-family: times new roman;position: absolute; top: 2px; left: 37px; color: #ffeeff">Check Out</h2>    
+                
+                <a href="https://www.facebook.com/tyron.m.bd.2024" class="qm" target="_blank" rel="noopener"  style="padding: 5px; animation: fadeUp 3.8s ease-in-out both; position: absolute; top: 190px; left: 35px; border: 2px solid rgba(244, 244, 244, 0.2); font-weight: 320; font-size: 16px; border-radius: 6px; color: white;">Facebook</a>             
+                <img src="fb.png" height ="30" width ="30" style="position: absolute; top: 191px; left: 143px; animation: fadeUp 3.8s ease-in-out both;">              
+                <a href="https://www.instagram.com/tyrondavebaladjay?lqvp=OWdicXZ5YnFlZDhs" class="qm" target="_blank" rel="noopener"  style="padding: 5px; animation: fadeUp 3.8s ease-in-out both; position: absolute; top: 265px; left: 35px; border: 2px solid rgba(244, 244, 244, 0.2); font-weight: 320; font-size: 16px; border-radius: 6px; color: white;">Instagram</a>             
+                <img src="insta.png" height ="45" width ="45" style="position: absolute; top: 260px; left: 134px; animation: fadeUp 3.8s ease-in-out both;">              
+                <a href="https://youtube.com/@mint-aoa?si=iu1iEHYKpsgRQWNJ" class="qm" target="_blank" rel="noopener"  style="padding: 5px; animation: fadeUp 3.8s ease-in-out both; position: absolute; top: 115px; left: 35px; border: 2px solid rgba(244, 244, 244, 0.2); font-weight: 320; font-size: 16px; border-radius: 6px; color: white;">YouTube</a>             
+                <img src="yticon.png" height ="50" width ="50" style="position: absolute; top: 108px; left: 133px; animation: fadeUp 3.8s ease-in-out both;">              
+                <hr style="position: absolute; top: 68px; left: 35px; width: 271px; margin: 0; border: none; height: 2px; background: #353535;">                   
+            </div>
+            
+            
+        </section>
+<footer style="background: #111111; color: white; text-align: center; padding: 6px 5px; border-top: 2px solid #d6006f; font-family: sans-serif;">
+  <h3 style="position: relative; bottom: -10px; margin: 0 0 6px; color: #b357ff; font-family: monospace;">TL | ITCOM-1</h3>
+    <p style="position: relative; bottom: -10px;margin: 0 0 14px; font-size: 12px; color: #cccccc;">Encouragement • Dedication • Knowledge</p>
+
+    <p style="position: relative; bottom: -10px;margin: 0 0 5px; font-size: 13px;">
+        <a href="about.html" style="position: relative; bottom: 3px;color: #fdf9a9; margin: 0 8px;">About</a>
+        
+        <a href="contact.html" style="position: relative; bottom: 3px;color: #fdf9a9; margin: 0 8px;">Contact</a>
+         <hr style="border: none; height: 1px; background #444444; margin: 0 0 12px;">
+
+    </p>
+            <hr style="border: none; height: 1px; background: #444444; margin: 0 0 12px;">
+
+     
+    <p style="margin: 0; font-size: 11px; color: #999999;">© 2026 Tyron &amp; John Lloyd. All rights reserved.</p>
+    </footer>
+            
+       
+        
+        <script>
+        var navLine = document.createElement('div');
+    navLine.id = 'navLine';
+    document.body.appendChild(navLine);
+
+        function putLine(link) {
+        var box = link.getBoundingClientRect();
+        var style = getComputedStyle(link);
+        var side = parseFloat(style.paddingLeft);
+        var under = parseFloat(style.paddingBottom) + parseFloat(style.borderBottomWidth);
+
+        navLine.style.left = (box.left + window.scrollX + side) + 'px';
+        navLine.style.width = (box.width - side * 2) + 'px';
+        navLine.style.top = (box.bottom + window.scrollY - under + 1) + 'px';
+    }
+window.addEventListener('pageshow', function () {
+        putLine(document.querySelector('li a.active'));
+    });
+document.querySelectorAll('li a').forEach(function (link) {
+        link.addEventListener('click', function (event) {
+            event.preventDefault();
+            putLine(link);
+            setTimeout(function () {
+                window.location.href = link.href;
+            }, 450);
+        });
+    });
+function toggleFrame() {
+    const frame = document.getElementById('moreFrame');
+    const button = document.getElementById('moreButton');
+    const card = document.getElementById('moreCard');
+    const blur = document.getElementById('blurLayer');
+    if (button.textContent === 'View more ➤') {
+        blur.style.zIndex = '11';
+        card.style.zIndex = '12';
+        blur.classList.add('show');
+        frame.onanimationend = null;
+        frame.style.display = 'block';
+        frame.style.animation = 'fadeUp 0.8s ease both';
+        button.textContent = 'Close ◄';
+    } else {
+        blur.classList.remove('show');
+        frame.style.animation = 'fadeDown 0.8s ease both';
+        button.textContent = 'View more ➤'; 
+        frame.onanimationend = function() {        
+            frame.style.display = 'none';
+            card.style.zIndex = '2';
+            blur.style.zIndex = '';
+        };
+    }
+}
+        function toggleAbout() {
+    const about = document.getElementById('aboutFrame');
+    const blur = document.getElementById('blurLayer');
+
+    if (about.dataset.open !== 'yes') {
+        about.dataset.open = 'yes';
+        blur.classList.add('show');
+        about.onanimationend = null;
+        about.style.display = 'block';
+        about.style.animation = 'fadeUp 0.8s ease both';
+    } else {
+        about.dataset.open = 'no';
+        blur.classList.remove('show');
+        about.style.animation = 'fadeDown 0.8s ease both';
+        about.onanimationend = function () {
+            about.style.display = 'none';
+        };
+    }
+}
+</script>
+</body>
+</html>

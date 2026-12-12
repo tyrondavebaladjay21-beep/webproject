@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+
+<html>
+<meta name = "viewport" content = "width=device-width, initial-scale=1.0">
+<meta charset = "UTF-8">
+<head>
+   <style>
+body {
+ background: gray;
+  margin: 0;
+  min-height: 100vh; 
+  display: flex;
+  flex-direction: column;
+ 
+}
+  .fancy-line {
+            height: 1px;
+            border: none;
+            background: linear-gradient(to bottom, rgba(0, 0, 0,0.1) 80%, gray 250%);
+            margin: 0px 0px;
+            border-radius: 0px;
+            position: relative;
+            }
+  ul {
+            margin: 0;
+            padding: 11px 0 0 51px;
+        }
+  html, body {
+            overflow-x: hidden;
+        }
+
+   .positioning {
+            position: relative;
+            top: -29px;
+            left: 245px;
+        }
+  img {
+            box-shadow: 0 0 8px rgba(0, 0, 0, 0.6);
+            box-shadow: none;
+            filter: drop-shadow(0 0 4px rgba(0,0,0,0.6));
+        }
+  
+  .screen-edge-frame {
+            position: fixed;
+            top: 0;
+            left: 0;
+            bottom: 0;
+            right:0;
+            pointer-events: none;
+            box-sizing: border-box;
+            border: 5px solid #1b1b1b;
+            z-index: 100;
+        }
+  
+  @keyframes fadeUp {
+            from {
+                opacity: 0;
+                transform: translateY(8px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0px);
+            }
+        }
+  li {
+            position: relative;
+            top: 6px;
+            list-style: none;
+            display: inline-block;
+            right: -21px;
+            
+        }
+
+        li a {
+            color: #fdf9a9;
+            font-size: 13px;
+            font-weight: 400;
+            margin-left: 51px;
+            margin-right: -43px;
+            text-shadow:
+                0 0 1px #ffcd22,
+                0 0 10px #ffcd22,
+                0 0 1px #ffcd22,
+                0 0 1px #ffcd22;
+        }
+
+        li a {
+            text-decoration: none;
+            padding-bottom: 1px;
+            border-bottom: 1px solid transparent;
+            display: inline-block;
+        }
+      .paragraph{
+        font-family: calibri, sans-serif;
+        font-size: 20px;
+        color: rgba(255,255,0,0.9);
+        text-shadow: 0 0 11px yellow;      
+        font-weight: 260;
+        text-align: justify;
+    }
+    
+</style>  
+ 
+  <title>Step by Step</title>
+</head>
+<body>
+  <div class="screen-edge-frame"></div>
+  
+    <div class="fancy-line" style="z-index: 10; box-shadow: 0px 1px 8px rgba(0,0,0,0.3); height: 55px; margin-bottom: 12px; border-radius: 4px;">
+        <ul>
+            <li><a href="Photos.html" style="animation: none; position: relative; top: -6px; left: 55px;">Photos</a></li>
+            <li><a href="index.html" style="animation: none;position: relative; top: -6px; left: 155px; text-decoration: none; margin-right: -30px; margin-left: -192px; font-size: 13px; padding: 4px;">Main Page</a></li>
+        </ul>
+        <img src="logo_TL.svg" height="28" width="50" style="; box-shadow: 0 0px 8px rgba(0, 0, 0, 0.6); position: relative; top: -42px; left: 20px">
+        <img src ="2598163.png" height="50" width="50" class="positioning" style="animation: fadeUp 2s ease-in-out both;">
+    </div>
+
+  <div style="padding: 0 20px 40px; animation: fadeUp 1s ease-in-out both;">
+   
+   <p class="paragraph" style="text-shadow: 0 0 13px pink;"><span style="font-weight: 350; background: linear-gradient(130deg, #ff00c1 20%, purple, #ff00c1 50%, #ff00c1 60%); background-clip: text; color: transparent;">Step by Step: </span>"Firstly, go to Barangay Importante, a road that goes up is the right way, along the way you'll stumble upon the Calawag Mountain Resort, keep heading forward, ahead is a Barangay Tuno, you will see a sign indicating the location of Bugtong Bato falls.</p>  
+   
+   <div style="padding: 7px; background: rgba(0,0,0,0.1); border-radius: 20px;">  
+   <p class="paragraph" style="text-shadow: 0 0 13px pink;"><span style="font-weight: 350; background: linear-gradient(130deg, #ff00c1 20%, purple, #ff00c1 50%, #ff00c1 60%); background-clip: text; color: transparent;">TWO TIPS: </span></p>  
+   <p class="paragraph" style="text-shadow: 0 0 13px pink;"><span style="font-size: 25px; color: rgba(0,0,0,0.4);">•</span> Have a tour guide with you.</p>
+   <p class="paragraph" style="text-shadow: 0 0 13px pink;"><span style="font-size: 25px; color: rgba(0,0,0,0.4);">•</span> Ask around for directions if you don't have a tour guide.</p>
+   </div>
+
+  </div>
+  <!-- ========== FOOTER ========== -->
+    <footer style="background: #111111; color: white; text-align: center; padding: 10px 5px 15px; border-top: 2px solid #d6006f; margin-top: auto; font-family: sans-serif;">
+        <h3 style="margin: 0 0 6px; color: #b357ff; font-family: monospace;">TL | ITCOM-1</h3>
+        <p style="margin: 0 0 14px; font-size: 12px; color: #cccccc;">Encouragement • Dedication • Knowledge</p>
+        <p style="margin: 0 0 5px; font-size: 13px;">
+            <a href="about.html" style="text-decoration: none; color: #fdf9a9; margin: 0 8px;">About</a>
+            <a href="contact.html" style="text-decoration: none; color: #fdf9a9; margin: 0 8px;">Contact</a>
+        </p>
+        <hr style="border: none; height: 1px; background: #444444; margin: 0 0 12px;">
+        <p style="margin: 0; font-size: 11px; color: #999999;">© 2026 Tyron &amp; John Lloyd. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
